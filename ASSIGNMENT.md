@@ -54,12 +54,12 @@ Then paste your GitHub repo URL into the Canvas assignment and submit.
 
 | Criterion | Points |
 |-----------|--------|
-| Evidence of running a local model (Local AI Log filled in) | 2 |
+| Evidence of running a local model (Local AI Log filled in) | 3 |
 | Three Prompts exercise completed — local and cloud compared | 1 |
 | Creative artifact included or linked | 1 |
 | Reflection: all 5 sections (~300 words) | 1 |
 | Reflection engages critically with ownership/control prompt | 1 |
-| **Total** | **5** |
+| **Total** | **7** |
 
 ---
 
